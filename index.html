@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COVID-19 Early Outbreak Dashboard (Feb–Mar 2020)</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="./chart.umd.min.js"></script>
+</head>
+<body>
+  <header class="dashboard-header">
+    <div>
+      <h1>COVID-19 Early Outbreak Dashboard</h1>
+      <p>Epidemiological Trends: February – March 2020</p>
+    </div>
+
+    <div class="controls">
+      <div class="control-group">
+        <label for="countrySelect">Country</label>
+        <select id="countrySelect"></select>
+      </div>
+
+      <div class="control-group">
+        <label for="startDate">From</label>
+        <input type="date" id="startDate" />
+      </div>
+
+      <div class="control-group">
+        <label for="endDate">To</label>
+        <input type="date" id="endDate" />
+      </div>
+    </div>
+  </header>
+
+  <main class="dashboard-container">
+    <!-- 4 Key Metric Cards -->
+    <section class="kpi-grid">
+      <article class="kpi-card confirmed">
+        <h3>Confirmed Cases</h3>
+        <p id="kpiConfirmed">0</p>
+      </article>
+      <article class="kpi-card active">
+        <h3>Active Cases</h3>
+        <p id="kpiActive">0</p>
+      </article>
+      <article class="kpi-card recovered">
+        <h3>Recoveries</h3>
+        <p id="kpiRecovered">0</p>
+      </article>
+      <article class="kpi-card deaths">
+        <h3>Deaths</h3>
+        <p id="kpiDeaths">0</p>
+      </article>
+    </section>
+
+    <!-- Line & Bar Charts -->
+    <section class="charts-grid">
+      <div class="chart-card">
+        <h2>Cumulative Outbreak Trajectory</h2>
+        <div class="chart-wrapper">
+          <canvas id="cumulativeChart"></canvas>
+        </div>
+      </div>
+
+      <div class="chart-card">
+        <h2>Daily New Confirmed Cases</h2>
+        <div class="chart-wrapper">
+          <canvas id="dailyChart"></canvas>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
