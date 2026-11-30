@@ -1,8 +1,7 @@
 # COVID-19 Early Outbreak Dashboard (February – March 2020)
 
 **Author:** Aphiwe Nekiwe  
-**GitHub Repository:** [://github.com](https://://github.com)
-
+**GitHub Repository:** [github.com/aphiwe-nekiwe/covid-19-early-outbreak-dashboard](https://github.com)
 An interactive epidemiological data dashboard built for public health researchers to visualize how the COVID-19 outbreak evolved across key countries from initial containment in February 2020 through the World Health Organization (WHO) pandemic declaration on March 11, 2020.
 
 ---
@@ -90,12 +89,30 @@ Because the application loads `covid-19.json` asynchronously via the Fetch API (
 ---
 
 ## Testing & Verification Evidence
-Screenshots validating data accuracy, country switching, calculations, and tablet responsiveness are stored in the [`screenshots/`](./screenshots/) folder:
+
+Screenshots validating data accuracy, country switching, calculations, and tablet responsiveness are included in the repository root:
 
 | Test Case | Screenshot File | Verified Outcome |
 | :--- | :--- | :--- |
-| **China Outbreak Trend** | `screenshots/China-peak.png` | Confirms February peak in new cases and March plateau/recovery trend. |
-| **Italy Outbreak Surge** | `screenshots/Italy-surge.png` | Confirms exponential growth curve in March 2020. |
-| **South Africa Timeline** | `screenshots/South-africa-march5.png` | Confirms first case on `2020-03-05` and accurate KPI math (`1,353 - 31 - 5 = 1,317` active). |
-| **Daily New Cases Math** | `screenshots/Calculation-verification.png` | Verifies bar chart tooltip values match $\text{Confirmed}_t - \text{Confirmed}_{t-1}$ against raw JSON figures. |
-| **Tablet Responsiveness** | `screenshots/Tablet-responsive.png` | Confirms clean 2×2 KPI grid and stacked chart layout at tablet viewport width. |
+| **China Outbreak Trend** | [`China-peak.png`](China-peak.png) | Confirms February peak in new cases and March plateau/recovery trend. |
+| **Italy Outbreak Surge** | [`Italy-surge.png`](Italy-surge.png) | Confirms exponential growth curve in March 2020. |
+| **South Africa Timeline** | [`South-africa-march5.png`](South-africa-march5.png) | Confirms first case on `2020-03-05` and accurate KPI math (`1,353 - 31 - 5 = 1,317` active). |
+| **Daily New Cases Math** | [`Calculation-verification.png`](Calculation-verification.png) | Verifies bar chart tooltip values match `Confirmed(t) - Confirmed(t-1)` against raw JSON figures. |
+| **Tablet Responsiveness** | [`Tablet-responsive.png`](Tablet-responsive.png) | Confirms clean 2×2 KPI grid and stacked chart layout at tablet viewport width. |
+
+### Visual Previews
+
+#### China – February Peak & March Flattening
+![China Peak](China-peak.png)
+
+#### Italy – Rapid March Acceleration
+![Italy Surge](Italy-surge.png)
+
+#### South Africa – First Case on March 5, 2020
+![South Africa Timeline](South-africa-march5.png)
+
+#### Daily New Cases Calculation Verification
+![Calculation Verification](Calculation-verification.png)
+
+#### Responsive Tablet Layout
+![Tablet Responsive Layout](Tablet-responsive.png)
