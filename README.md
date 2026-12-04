@@ -116,3 +116,5 @@ Screenshots validating data accuracy, country switching, calculations, and table
 
 #### Responsive Tablet Layout
 ![Tablet Responsive Layout](Tablet-responsive.png)
+
+**Status:** Submitted for SFIA Level 3 Review
